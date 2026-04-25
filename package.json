@@ -1,0 +1,40 @@
+{
+  "name": "south-africa-utils",
+  "version": "1.0.0",
+  "description": "South African developer utilities: ID number validation, phone formatting, bank account checks, VAT number validation, ZAR currency formatting",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist/"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/__tests__/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "south-africa",
+    "sa",
+    "id-number",
+    "validation",
+    "phone",
+    "bank-account",
+    "vat",
+    "zar",
+    "currency"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TlangelaniBrian/south-africa-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TlangelaniBrian/south-africa-utils/issues"
+  },
+  "homepage": "https://github.com/TlangelaniBrian/south-africa-utils#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
