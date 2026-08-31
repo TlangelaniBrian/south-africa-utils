@@ -4,6 +4,17 @@ South African developer utilities: ID number validation, phone formatting, bank 
 
 Zero dependencies. Fully typed. Works in Node.js and browser.
 
+## Install without npm login
+
+Until the package is published to npm, install from the GitHub Release:
+
+```bash
+# Download south-africa-utils-1.0.0.tgz from the release, then:
+npm install ./south-africa-utils-1.0.0.tgz
+```
+
+[Latest release](https://github.com/TlangelaniBrian/south-africa-utils/releases/latest)
+
 ## Installation
 
 ```bash
